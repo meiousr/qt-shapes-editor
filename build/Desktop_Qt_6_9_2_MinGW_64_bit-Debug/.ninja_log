@@ -1,0 +1,19 @@
+# ninja log v6
+1115	5481	7874126592072333	CMakeFiles/lb7.dir/myshape.cpp.obj	672f38b1a2709bf0
+62	392	7881620021853245	lb7_autogen/timestamp	5849a0a34e67002d
+62	392	7881620021853245	lb7_autogen/mocs_compilation.cpp	5849a0a34e67002d
+1219	5641	7874126593134335	CMakeFiles/lb7.dir/triangle.cpp.obj	c0c9bcc63c5eb8c1
+62	392	7881620021853245	C:/OOP/lb7/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/lb7_autogen/timestamp	5849a0a34e67002d
+62	392	7881620021853245	C:/OOP/lb7/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/lb7_autogen/mocs_compilation.cpp	5849a0a34e67002d
+1160	5422	7874126592517760	CMakeFiles/lb7.dir/circle.cpp.obj	7a6481378a0bdb3e
+539	5501	7881620026617139	CMakeFiles/lb7.dir/drawingArea.cpp.obj	42796b7cad34e832
+393	4650	7881620025161541	CMakeFiles/lb7.dir/main.cpp.obj	cda6ace63e307ec7
+1189	5407	7874126592805524	CMakeFiles/lb7.dir/rectangle.cpp.obj	e0299178d7f1592f
+411	3634	7881620025346150	CMakeFiles/lb7.dir/group.cpp.obj	3cc9d348eed3f21
+485	3808	7881620026072632	CMakeFiles/lb7.dir/arrow.cpp.obj	70f215bf00a2166c
+442	3783	7881620025636255	CMakeFiles/lb7.dir/selection.cpp.obj	65d1fb1d9ac59690
+1533	6482	7874873320419636	CMakeFiles/lb7.dir/lb7_autogen/mocs_compilation.cpp.obj	5efd0fbd85a06adc
+5501	6629	7881620076226042	lb7.exe	f8ddb06a3e0fce99
+513	5019	7881620026356053	CMakeFiles/lb7.dir/shapeTreeWidget.cpp.obj	7fc111e58fc18a74
+426	4258	7881620025495956	CMakeFiles/lb7.dir/shapeContainer.cpp.obj	f04ce100b2869bfb
+1562	7092	7874873320702380	CMakeFiles/lb7.dir/mainwindow.cpp.obj	d50812172011c734
